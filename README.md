@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there, I'm Ahmed Nafiz!
 
-<!--
-**Glassfinance1/Glassfinance1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bachelor's in Cybersecurity  
+Passionate about Pen Testing & Network Security  
+Malaysia
 
-Here are some ideas to get you started:
+## Skills & Tools
+- **Languages:** Python, C++, JavaScript
+- **Tools:** Linux, Nmap, Bash
+- **Concepts:** Network Security, Cryptography, Penetration Testing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Currently Learning
+- Ethical Hacking & Penetration Testing techniques
+- Practicing on TryHackMe
+- Building security tools with Python
+
+---
+
+##  My Goal
+Aspiring Penetration Tester & Security Analyst  
+Actively looking for **Cybersecurity Internship** opportunities
+
+---
+
+## Let's Connect
+📧 Email: ahmed.sicx@gmail.com  
+💼 LinkedIn: [linkedin.com/in/AhmedNafiz](https://www.linkedin.com/in/nafiz-ahmed-99487133b/)
+
